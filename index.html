@@ -1,0 +1,885 @@
+<!DOCTYPE html>
+<html lang="vi" class="h-full bg-slate-50">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tính Điểm Tốt Nghiệp THPT 2026 - Chuẩn GDPT 2018</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 6px;
+            height: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f5f9;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #94a3b8;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col justify-between text-slate-800 antialiased">
+
+    <!-- Header Section -->
+    <header class="bg-gradient-to-r from-blue-700 via-indigo-700 to-violet-800 text-white shadow-lg relative overflow-hidden">
+        <div class="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(255,255,255,0.15),transparent_50%)]"></div>
+        <div class="max-w-6xl mx-auto px-4 py-6 md:py-8 relative z-10">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-6">
+                <!-- Logo Left Side -->
+                <div class="flex items-center gap-3">
+                    <div class="p-3 bg-white/10 rounded-2xl backdrop-blur-md border border-white/20">
+                        <i data-lucide="graduation-cap" class="w-8 h-8 text-yellow-300"></i>
+                    </div>
+                    <div>
+                        <h1 class="text-xl md:text-2xl font-extrabold tracking-tight">CÔNG CỤ TÍNH ĐIỂM TỐT NGHIỆP THPT 2026</h1>
+                        <p class="text-xs md:text-sm text-blue-100 mt-1 font-medium flex items-center gap-1">
+                            <span class="inline-block w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                            Cập nhật chuẩn chương trình Giáo dục phổ thông mới (GDPT 2018)
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Right Side Tools: Sound, Brand Logo & Zalo Contact -->
+                <div class="flex flex-wrap items-center gap-3 justify-center md:justify-end">
+                    <!-- Sound Button -->
+                    <div class="bg-white/10 p-1 rounded-xl border border-white/10 backdrop-blur-md shrink-0">
+                        <button id="btn-sound" onclick="toggleSound()" class="p-2 hover:bg-white/10 rounded-lg text-white transition-all flex items-center gap-2 text-xs font-semibold" title="Bật/Tắt âm thanh hiệu ứng">
+                            <i id="sound-icon" data-lucide="volume-2" class="w-4 h-4 text-yellow-300"></i>
+                            <span>Âm thanh: Bật</span>
+                        </button>
+                    </div>
+                    
+                    <!-- Creative Logo "Học toán cùng thầy Khánh" -->
+                    <div class="flex items-center gap-2.5 bg-gradient-to-r from-amber-400/20 to-yellow-500/20 border border-yellow-400/30 px-3 py-1.5 rounded-2xl backdrop-blur-md shadow-inner shrink-0">
+                        <!-- Custom Stylized Math Emblem Logo -->
+                        <div class="relative w-8 h-8 flex items-center justify-center bg-gradient-to-br from-yellow-300 to-amber-500 rounded-xl shadow-md text-slate-950 font-black text-sm">
+                            <span>f(x)</span>
+                            <span class="absolute -top-1 -right-1 w-2 h-2 bg-emerald-400 rounded-full animate-ping"></span>
+                        </div>
+                        <div class="flex flex-col text-left">
+                            <span class="text-[9px] font-bold text-yellow-300 tracking-widest uppercase leading-none">HỌC TOÁN CÙNG</span>
+                            <span class="text-xs font-extrabold text-white tracking-tight leading-tight">THẦY KHÁNH</span>
+                        </div>
+                    </div>
+
+                    <!-- Zalo & Phone Contact -->
+                    <a href="https://zalo.me/0395951126" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2 bg-white/10 hover:bg-white/20 border border-white/10 hover:border-white/20 px-3.5 py-1.5 rounded-2xl backdrop-blur-md transition-all group shadow-sm shrink-0" title="Liên hệ Zalo Thầy Khánh hỗ trợ học tập">
+                        <!-- Styled Zalo Blue Icon -->
+                        <div class="w-7 h-7 bg-white rounded-xl flex items-center justify-center shadow-sm group-hover:scale-105 transition-transform">
+                            <svg class="w-5 h-5 fill-blue-600" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M12 2C6.477 2 2 5.92 2 10.76c0 2.872 1.638 5.418 4.186 7.03-.175.76-.63 2.126-.748 2.508-.15.485.148.473.31.365.127-.085 2.012-1.362 2.808-1.92.17.02.343.03.518.03 5.523 0 10-3.92 10-8.76C22 5.92 17.523 2 12 2zm1.657 11.83h-3.314c-.394 0-.585-.47-.307-.75l2.42-2.42h-2.113a.473.473 0 0 1-.473-.473v-.474c0-.26.213-.473.473-.473h3.314c.394 0 .585.47.307.75l-2.42 2.42h2.113c.26 0 .473.213.473.473v.474a.473.473 0 0 1-.473.473z"/>
+                            </svg>
+                        </div>
+                        <div class="flex flex-col text-left">
+                            <span class="text-[8px] font-bold text-sky-300 leading-none uppercase">HỖ TRỢ ZALO</span>
+                            <span class="text-xs font-extrabold text-white leading-tight font-mono tracking-wide">0395.951.126</span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Grid -->
+    <main class="flex-grow max-w-6xl w-full mx-auto px-4 py-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+            
+            <!-- Left Panel: Input Fields (7 Cols) -->
+            <section class="lg:col-span-7 space-y-6">
+                
+                <!-- Setup Weights Option (Cố định 50:50) -->
+                <div class="bg-gradient-to-r from-indigo-50/80 to-blue-50/80 p-5 rounded-3xl border border-indigo-100/60 flex items-center gap-4 shadow-sm">
+                    <div class="p-3 bg-white text-indigo-600 rounded-2xl shadow-sm border border-indigo-50 shrink-0">
+                        <i data-lucide="scale" class="w-6 h-6"></i>
+                    </div>
+                    <div>
+                        <h2 class="text-xs font-bold text-slate-400 uppercase tracking-wider">Trọng số xét tốt nghiệp 2026</h2>
+                        <p class="text-sm text-slate-700 mt-1 font-semibold">
+                            Áp dụng tỷ lệ mặc định: <span class="text-indigo-600 font-extrabold">50% Điểm thi + 50% Điểm trung bình cả ba năm</span>
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Input Scores Section -->
+                <div class="bg-white p-6 md:p-8 rounded-3xl shadow-sm border border-slate-100 space-y-6">
+                    
+                    <!-- Section Title -->
+                    <div class="flex justify-between items-center border-b border-slate-100 pb-4">
+                        <div class="flex items-center gap-3">
+                            <span class="p-2 bg-blue-50 text-blue-600 rounded-xl">
+                                <i data-lucide="book-open" class="w-5 h-5"></i>
+                            </span>
+                            <div>
+                                <h2 class="text-lg font-bold text-slate-800">Điểm thi các môn tốt nghiệp</h2>
+                                <p class="text-xs text-slate-500">Hỗ trợ nhập dấu phẩy "," hoặc dấu chấm "." tối đa 2 chữ số thập phân</p>
+                            </div>
+                        </div>
+                        <button onclick="clearScores()" class="text-xs font-semibold text-rose-600 hover:text-rose-700 flex items-center gap-1 hover:bg-rose-50 px-3 py-1.5 rounded-lg transition-all">
+                            <i data-lucide="rotate-ccw" class="w-3.5 h-3.5"></i> Xóa dữ liệu
+                        </button>
+                    </div>
+
+                    <!-- 4 Exams Fields Grid -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                        
+                        <!-- Môn 1: Toán -->
+                        <div class="space-y-2">
+                            <label class="flex justify-between text-xs font-bold text-slate-700">
+                                <span class="flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-blue-600"></span>Toán học <span class="text-rose-500 font-normal">(Bắt buộc)</span></span>
+                                <span id="badge-toan" class="hidden text-rose-600 text-[10px] bg-rose-50 px-1.5 py-0.5 rounded border border-rose-100">⚠️ Điểm liệt!</span>
+                            </label>
+                            <div class="relative">
+                                <input type="text" id="score-toan" placeholder="Ví dụ: 8,50" class="score-input w-full px-4 py-3 bg-slate-50 border border-slate-200 rounded-2xl focus:bg-white focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition-all outline-none font-semibold text-slate-800 placeholder-slate-400">
+                                <span class="absolute right-4 top-1/2 -translate-y-1/2 text-xs font-medium text-slate-400">Điểm</span>
+                            </div>
+                        </div>
+
+                        <!-- Môn 2: Ngữ văn -->
+                        <div class="space-y-2">
+                            <label class="flex justify-between text-xs font-bold text-slate-700">
+                                <span class="flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-indigo-600"></span>Ngữ văn <span class="text-rose-500 font-normal">(Bắt buộc)</span></span>
+                                <span id="badge-van" class="hidden text-rose-600 text-[10px] bg-rose-50 px-1.5 py-0.5 rounded border border-rose-100">⚠️ Điểm liệt!</span>
+                            </label>
+                            <div class="relative">
+                                <input type="text" id="score-van" placeholder="Ví dụ: 7,25" class="score-input w-full px-4 py-3 bg-slate-50 border border-slate-200 rounded-2xl focus:bg-white focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 transition-all outline-none font-semibold text-slate-800 placeholder-slate-400">
+                                <span class="absolute right-4 top-1/2 -translate-y-1/2 text-xs font-medium text-slate-400">Điểm</span>
+                            </div>
+                        </div>
+
+                        <!-- Môn 3: Tự chọn 1 -->
+                        <div class="space-y-2">
+                            <label class="flex justify-between text-xs font-bold text-slate-700">
+                                <div class="flex items-center gap-1.5">
+                                    <span class="w-1.5 h-1.5 rounded-full bg-violet-600"></span>
+                                    <span>Tự chọn 1</span>
+                                </div>
+                                <span id="badge-tc1" class="hidden text-rose-600 text-[10px] bg-rose-50 px-1.5 py-0.5 rounded border border-rose-100">⚠️ Điểm liệt!</span>
+                            </label>
+                            <div class="relative">
+                                <input type="text" id="score-tc1" placeholder="Ví dụ: 6,75" class="score-input w-full px-4 py-3 bg-slate-50 border border-slate-200 rounded-2xl focus:bg-white focus:ring-2 focus:ring-violet-500 focus:border-violet-500 transition-all outline-none font-semibold text-slate-800 placeholder-slate-400">
+                                <span class="absolute right-4 top-1/2 -translate-y-1/2 text-xs font-medium text-slate-400">Điểm</span>
+                            </div>
+                        </div>
+
+                        <!-- Môn 4: Tự chọn 2 -->
+                        <div class="space-y-2">
+                            <label class="flex justify-between text-xs font-bold text-slate-700">
+                                <div class="flex items-center gap-1.5">
+                                    <span class="w-1.5 h-1.5 rounded-full bg-violet-600"></span>
+                                    <span>Tự chọn 2</span>
+                                </div>
+                                <span id="badge-tc2" class="hidden text-rose-600 text-[10px] bg-rose-50 px-1.5 py-0.5 rounded border border-rose-100">⚠️ Điểm liệt!</span>
+                            </label>
+                            <div class="relative">
+                                <input type="text" id="score-tc2" placeholder="Ví dụ: 8,00" class="score-input w-full px-4 py-3 bg-slate-50 border border-slate-200 rounded-2xl focus:bg-white focus:ring-2 focus:ring-violet-500 focus:border-violet-500 transition-all outline-none font-semibold text-slate-800 placeholder-slate-400">
+                                <span class="absolute right-4 top-1/2 -translate-y-1/2 text-xs font-medium text-slate-400">Điểm</span>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- Academic / Support Scores Section -->
+                    <div class="pt-6 border-t border-slate-100 space-y-4">
+                        <div class="flex items-center gap-3 mb-2">
+                            <span class="p-2 bg-emerald-50 text-emerald-600 rounded-xl">
+                                <i data-lucide="award" class="w-5 h-5"></i>
+                            </span>
+                            <h3 class="text-base font-bold text-slate-800">Điểm học bạ & Khuyến khích</h3>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                            <!-- ĐTB 3 Năm -->
+                            <div class="space-y-2">
+                                <label class="block text-xs font-bold text-slate-700 flex items-center gap-1">
+                                    Điểm trung bình cả ba năm <span class="text-rose-500">*</span>
+                                </label>
+                                <div class="relative">
+                                    <input type="text" id="score-dtb12" placeholder="Ví dụ: 8,20" class="score-input w-full px-4 py-3 bg-slate-50 border border-slate-200 rounded-2xl focus:bg-white focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500 transition-all outline-none font-semibold text-slate-800 placeholder-slate-400">
+                                    <span class="absolute right-4 top-1/2 -translate-y-1/2 text-xs font-medium text-slate-400">Điểm</span>
+                                </div>
+                            </div>
+
+                            <!-- Điểm Khuyến Khích -->
+                            <div class="space-y-2">
+                                <label class="block text-xs font-bold text-slate-700 flex items-center gap-1" title="Điểm chứng chỉ nghề, học sinh giỏi các cấp, tin học, ngoại ngữ v.v.">
+                                    Điểm Khuyến khích
+                                    <i data-lucide="help-circle" class="w-3.5 h-3.5 text-slate-400 cursor-help"></i>
+                                </label>
+                                <div class="relative">
+                                    <input type="text" id="score-khuyenkhich" placeholder="Ví dụ: 1,5 hoặc 2" class="score-input w-full px-4 py-3 bg-slate-50 border border-slate-200 rounded-2xl focus:bg-white focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500 transition-all outline-none font-semibold text-slate-800 placeholder-slate-400">
+                                    <span class="absolute right-4 top-1/2 -translate-y-1/2 text-xs font-medium text-slate-400">Điểm</span>
+                                </div>
+                            </div>
+
+                            <!-- Điểm Ưu Tiên -->
+                            <div class="space-y-2">
+                                <label class="block text-xs font-bold text-slate-700 flex items-center gap-1" title="Điểm cộng theo vùng miền, đối tượng chính sách">
+                                    Điểm Ưu tiên
+                                    <i data-lucide="help-circle" class="w-3.5 h-3.5 text-slate-400 cursor-help"></i>
+                                </label>
+                                <div class="relative">
+                                    <input type="text" id="score-uutien" placeholder="Ví dụ: 0,25 hoặc 0,5" class="score-input w-full px-4 py-3 bg-slate-50 border border-slate-200 rounded-2xl focus:bg-white focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500 transition-all outline-none font-semibold text-slate-800 placeholder-slate-400">
+                                    <span class="absolute right-4 top-1/2 -translate-y-1/2 text-xs font-medium text-slate-400">Điểm</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Custom Add Options for Khuyến khích -->
+                    <div class="bg-amber-50/50 p-4 rounded-2xl border border-amber-100 flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-xs text-amber-800">
+                        <div class="flex items-start gap-2.5">
+                            <i data-lucide="info" class="w-4 h-4 text-amber-600 mt-0.5 shrink-0"></i>
+                            <div>
+                                <span class="font-bold">Công thức tính điểm khuyến khích:</span>
+                                <p class="text-amber-700/90 mt-0.5">Mặc định điểm khuyến khích được chia cho 4 để cộng vào điểm trung bình môn thi hoặc cộng trực tiếp theo tùy chọn.</p>
+                            </div>
+                        </div>
+                        <div class="shrink-0">
+                            <select id="config-khuyenkhich" onchange="calculateScores()" class="bg-white border border-amber-200 text-amber-900 rounded-xl px-2.5 py-1.5 font-semibold focus:ring-amber-500 focus:border-amber-500 outline-none cursor-pointer">
+                                <option value="divide" selected>Khuyến khích chia 4 (Chuẩn)</option>
+                                <option value="direct">Cộng trực tiếp hoàn toàn</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Calculate Button -->
+                    <button onclick="triggerManualCalculate()" class="w-full bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 text-white font-extrabold py-4 px-6 rounded-2xl shadow-md hover:shadow-lg hover:-translate-y-0.5 transition-all flex items-center justify-center gap-2 text-base">
+                        <i data-lucide="calculator" class="w-5 h-5"></i>
+                        <span>TÍNH KẾT QUẢ NGAY</span>
+                    </button>
+
+                </div>
+
+            </section>
+
+            <!-- Right Panel: Results & Breakdown (5 Cols) -->
+            <section class="lg:col-span-5 space-y-6">
+                
+                <!-- Main Result Card -->
+                <div id="result-box" class="bg-white rounded-3xl shadow-md border border-slate-100 overflow-hidden transition-all duration-500">
+                    
+                    <!-- Header of Result Box (Color matches pass/fail state) -->
+                    <div id="result-header" class="bg-gradient-to-r from-slate-700 to-slate-800 text-white px-6 py-5 flex items-center justify-between">
+                        <div class="flex items-center gap-2">
+                            <i data-lucide="activity" class="w-5 h-5"></i>
+                            <span class="font-bold text-sm tracking-wide">TRẠNG THÁI KHẢO SÁT</span>
+                        </div>
+                        <span id="result-badge" class="text-xs font-extrabold bg-white/20 px-3 py-1 rounded-full border border-white/20 backdrop-blur-md">CHỜ NHẬP LIỆU</span>
+                    </div>
+
+                    <!-- Body of Result Box -->
+                    <div class="p-6 md:p-8 text-center space-y-6">
+                        
+                        <!-- Initial / Empty state display -->
+                        <div id="state-empty" class="py-12 px-4 space-y-3">
+                            <div class="w-16 h-16 bg-slate-100 text-slate-400 rounded-full flex items-center justify-center mx-auto">
+                                <i data-lucide="help-circle" class="w-8 h-8 animate-bounce"></i>
+                            </div>
+                            <h3 class="text-slate-600 font-bold">Chưa có đủ dữ liệu tính toán</h3>
+                            <p class="text-xs text-slate-400 max-w-xs mx-auto">Hãy điền đầy đủ điểm 4 môn thi THPT và Điểm trung bình cả ba năm để hệ thống tính toán kết quả xét tốt nghiệp trực tiếp.</p>
+                        </div>
+
+                        <!-- Calculated State (Hidden initially) -->
+                        <div id="state-calculated" class="hidden space-y-6 animate-fade-in">
+                            
+                            <div class="space-y-1">
+                                <span class="text-xs font-bold text-slate-400 tracking-wider uppercase">ĐIỂM XÉT TỐT NGHIỆP</span>
+                                <div class="flex items-baseline justify-center gap-1">
+                                    <span id="final-score" class="text-6xl font-black text-slate-900 tracking-tight">0.00</span>
+                                    <span class="text-xl font-bold text-slate-400">/ 10</span>
+                                </div>
+                            </div>
+
+                            <!-- Verdict Status Badge -->
+                            <div id="verdict-banner" class="mx-auto max-w-sm p-4 rounded-2xl flex items-center justify-center gap-3">
+                                <span id="verdict-icon-container" class="p-2 bg-white rounded-full flex items-center justify-center shadow-sm">
+                                    <i id="verdict-icon" data-lucide="check" class="w-6 h-6"></i>
+                                </span>
+                                <div class="text-left">
+                                    <span class="text-xs font-semibold block" id="verdict-subtext">Kết quả xét tốt nghiệp</span>
+                                    <span id="verdict-status" class="text-2xl font-extrabold block leading-tight">CHƯA XÁC ĐỊNH</span>
+                                </div>
+                            </div>
+
+                            <!-- Paralysis alert (shown conditionally) -->
+                            <div id="paralysis-alert-box" class="hidden bg-rose-50 border border-rose-100 text-rose-800 p-4 rounded-2xl text-xs text-left flex items-start gap-2.5">
+                                <i data-lucide="alert-triangle" class="w-4.5 h-4.5 text-rose-600 shrink-0 mt-0.5"></i>
+                                <div>
+                                    <span class="font-bold block">Rớt do điểm liệt!</span>
+                                    <p id="paralysis-details" class="text-rose-700/90 mt-0.5">Bạn có môn thi đạt từ 1.0 điểm trở xuống, không đủ điều kiện xét tốt nghiệp theo quy chế.</p>
+                                </div>
+                            </div>
+
+                            <!-- Disclaimer Required -->
+                            <div class="bg-slate-50 p-4 rounded-2xl border border-slate-100 text-xs text-slate-500 italic font-medium flex items-center justify-center gap-2">
+                                <i data-lucide="shield-alert" class="w-4.5 h-4.5 text-indigo-500 shrink-0"></i>
+                                <span>kết quả chỉ tham khảo chờ kết quả cuối cùng của BGD</span>
+                            </div>
+
+                            <!-- Calculation Steps Details -->
+                            <div class="border-t border-slate-100 pt-6 text-left space-y-3.5">
+                                <h4 class="text-xs font-extrabold text-slate-900 uppercase tracking-wider">Chi tiết các bước tính toán:</h4>
+                                
+                                <div class="space-y-2.5 text-sm">
+                                    <!-- DTB 4 mon thi -->
+                                    <div class="flex justify-between items-center bg-slate-50 p-2.5 rounded-xl">
+                                        <span class="text-slate-500 text-xs flex items-center gap-1">
+                                            <i data-lucide="file-text" class="w-3.5 h-3.5"></i> Trung bình 4 môn thi
+                                        </span>
+                                        <span id="step-dtb-exams" class="font-bold text-slate-800">0.00</span>
+                                    </div>
+                                    <!-- DTB Cả Ba Năm -->
+                                    <div class="flex justify-between items-center bg-slate-50 p-2.5 rounded-xl">
+                                        <span class="text-slate-500 text-xs flex items-center gap-1">
+                                            <i data-lucide="home" class="w-3.5 h-3.5"></i> Điểm trung bình cả ba năm
+                                        </span>
+                                        <span id="step-dtb-12" class="font-bold text-slate-800">0.00</span>
+                                    </div>
+                                    <!-- Khuyen Khich Cong -->
+                                    <div class="flex justify-between items-center bg-slate-50 p-2.5 rounded-xl">
+                                        <span class="text-slate-500 text-xs flex items-center gap-1">
+                                            <i data-lucide="gift" class="w-3.5 h-3.5"></i> Điểm khuyến khích cộng thêm
+                                        </span>
+                                        <span id="step-khuyenkhich" class="font-bold text-slate-800">0.00</span>
+                                    </div>
+                                    <!-- Uu Tien Cong -->
+                                    <div class="flex justify-between items-center bg-slate-50 p-2.5 rounded-xl">
+                                        <span class="text-slate-500 text-xs flex items-center gap-1">
+                                            <i data-lucide="plus-circle" class="w-3.5 h-3.5"></i> Điểm ưu tiên cộng thêm
+                                        </span>
+                                        <span id="step-uutien" class="font-bold text-slate-800">0.00</span>
+                                    </div>
+                                </div>
+
+                                <!-- Formula Display Box -->
+                                <div class="bg-indigo-50/30 p-3.5 rounded-2xl text-xs text-indigo-900 border border-indigo-50 space-y-1">
+                                    <span class="font-bold block text-[11px] text-indigo-800 uppercase tracking-wider">Công thức tính toán áp dụng:</span>
+                                    <p id="formula-math" class="font-mono text-indigo-900/90 leading-relaxed break-all bg-white/60 p-2 rounded-lg border border-indigo-100/30 mt-1"></p>
+                                </div>
+                            </div>
+
+                            <!-- Save Scenario CTA -->
+                            <button onclick="saveCurrentScenario()" class="w-full bg-slate-100 hover:bg-indigo-50 hover:text-indigo-600 text-slate-600 font-bold py-3 px-4 rounded-xl transition-all flex items-center justify-center gap-2 text-xs">
+                                <i data-lucide="save" class="w-4 h-4"></i>
+                                <span>Lưu kịch bản này để so sánh</span>
+                            </button>
+
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Scenario History Log (Hidden if empty) -->
+                <div id="history-box" class="hidden bg-white p-6 rounded-3xl shadow-sm border border-slate-100 space-y-4">
+                    <div class="flex justify-between items-center">
+                        <h3 class="text-xs font-extrabold text-slate-900 uppercase tracking-wider flex items-center gap-1.5">
+                            <i data-lucide="history" class="w-4.5 h-4.5 text-indigo-500"></i> Lịch sử kịch bản đã lưu
+                        </h3>
+                        <button onclick="clearHistory()" class="text-[10px] font-bold text-rose-500 hover:underline">Xóa tất cả</button>
+                    </div>
+                    <div id="history-list" class="space-y-3 max-h-60 overflow-y-auto pr-1">
+                        <!-- Dynamic items -->
+                    </div>
+                </div>
+
+                <!-- Useful Regulations Info -->
+                <div class="bg-blue-50/50 p-5 rounded-3xl border border-blue-100/50 space-y-3 text-xs text-blue-900">
+                    <h3 class="font-bold text-blue-950 flex items-center gap-1.5">
+                        <i data-lucide="info" class="w-4 h-4 text-blue-600"></i> Quy chế xét tốt nghiệp THPT 2026
+                    </h3>
+                    <ul class="space-y-2 text-blue-900/80 list-disc pl-4">
+                        <li><strong>Mô hình thi 2+2:</strong> Học sinh thi 4 môn bao gồm 2 môn bắt buộc (Toán, Văn) và 2 môn tự chọn trong số các môn còn lại được học ở lớp 12.</li>
+                        <li><strong>Điều kiện đỗ tốt nghiệp:</strong>
+                            <ol class="list-decimal pl-4 mt-1 space-y-1 text-blue-900/90">
+                                <li>Tất cả các bài thi đều phải đạt trên <strong>1.0 điểm</strong> (không dính điểm liệt).</li>
+                                <li>Điểm xét tốt nghiệp (ĐXTN) sau khi làm tròn đến hai chữ số thập phân phải đạt từ <strong>5.00 điểm</strong> trở lên.</li>
+                            </ol>
+                        </li>
+                    </ul>
+                </div>
+
+            </section>
+
+        </div>
+    </main>
+
+    <!-- Footer Required -->
+    <footer class="bg-slate-900 text-slate-400 py-8 border-t border-slate-800 text-center">
+        <div class="max-w-6xl mx-auto px-4 space-y-3">
+            <p class="text-xs">Công cụ được phát triển tự động bám sát các dự thảo và quy chế chính thức của Bộ Giáo dục và Đào tạo cho kỳ thi THPT năm 2026.</p>
+            <p class="text-xs text-slate-500">© 2026 - Ứng dụng hỗ trợ học sinh & giáo viên trường THPT Việt Nam.</p>
+        </div>
+    </footer>
+
+    <!-- Script Block -->
+    <script>
+        // System Config and State Variables
+        let audioEnabled = true;
+        const selectedRatio = 0.5; // Cố định tỷ lệ 50/50 (không thay đổi)
+        let savedScenarios = [];
+
+        // Elements
+        const inputs = document.querySelectorAll('.score-input');
+        const emptyState = document.getElementById('state-empty');
+        const calculatedState = document.getElementById('state-calculated');
+        const resultBox = document.getElementById('result-box');
+        const resultHeader = document.getElementById('result-header');
+        const resultBadge = document.getElementById('result-badge');
+        const finalScoreEl = document.getElementById('final-score');
+        const verdictBanner = document.getElementById('verdict-banner');
+        const verdictIconContainer = document.getElementById('verdict-icon-container');
+        const verdictIcon = document.getElementById('verdict-icon');
+        const verdictStatus = document.getElementById('verdict-status');
+        const verdictSubtext = document.getElementById('verdict-subtext');
+        const paralysisAlertBox = document.getElementById('paralysis-alert-box');
+        const paralysisDetails = document.getElementById('paralysis-details');
+        
+        // Step breakdowns
+        const stepDtbExams = document.getElementById('step-dtb-exams');
+        const stepDtb12 = document.getElementById('step-dtb-12');
+        const stepKhuyenkhich = document.getElementById('step-khuyenkhich');
+        const stepUutien = document.getElementById('step-uutien');
+        const formulaMath = document.getElementById('formula-math');
+
+        // History items
+        const historyBox = document.getElementById('history-box');
+        const historyList = document.getElementById('history-list');
+
+        // Sound Engine using Web Audio API (No external file requirements)
+        function playSound(isSuccess) {
+            if (!audioEnabled) return;
+            try {
+                const ctx = new (window.AudioContext || window.webkitAudioContext)();
+                const now = ctx.currentTime;
+                
+                if (isSuccess) {
+                    // Joyful major arpeggio
+                    const freqs = [523.25, 659.25, 783.99, 1046.50]; // C5, E5, G5, C6
+                    freqs.forEach((f, i) => {
+                        const osc = ctx.createOscillator();
+                        const gain = ctx.createGain();
+                        osc.type = 'triangle';
+                        osc.frequency.value = f;
+                        
+                        gain.gain.setValueAtTime(0, now + i * 0.08);
+                        gain.gain.linearRampToValueAtTime(0.12, now + i * 0.08 + 0.04);
+                        gain.gain.exponentialRampToValueAtTime(0.001, now + i * 0.08 + 0.4);
+                        
+                        osc.connect(gain);
+                        gain.connect(ctx.destination);
+                        osc.start(now + i * 0.08);
+                        osc.stop(now + i * 0.08 + 0.5);
+                    });
+                } else {
+                    // Sad descending minor sound
+                    const freqs = [392.00, 349.23, 293.66]; // G4, F4, D4
+                    freqs.forEach((f, i) => {
+                        const osc = ctx.createOscillator();
+                        const gain = ctx.createGain();
+                        osc.type = 'sine';
+                        osc.frequency.value = f;
+                        
+                        gain.gain.setValueAtTime(0, now + i * 0.12);
+                        gain.gain.linearRampToValueAtTime(0.12, now + i * 0.12 + 0.04);
+                        gain.gain.exponentialRampToValueAtTime(0.001, now + i * 0.12 + 0.4);
+                        
+                        osc.connect(gain);
+                        gain.connect(ctx.destination);
+                        osc.start(now + i * 0.12);
+                        osc.stop(now + i * 0.12 + 0.5);
+                    });
+                }
+            } catch (e) {
+                console.log('Audio error:', e);
+            }
+        }
+
+        function toggleSound() {
+            audioEnabled = !audioEnabled;
+            const soundIcon = document.getElementById('sound-icon');
+            const soundBtnText = document.querySelector('#btn-sound span');
+            if (audioEnabled) {
+                soundIcon.setAttribute('data-lucide', 'volume-2');
+                soundBtnText.textContent = "Âm thanh: Bật";
+                soundIcon.className = "w-4 h-4 text-yellow-300";
+            } else {
+                soundIcon.setAttribute('data-lucide', 'volume-x');
+                soundBtnText.textContent = "Âm thanh: Tắt";
+                soundIcon.className = "w-4 h-4 text-slate-400";
+            }
+            lucide.createIcons();
+        }
+
+        // Initialize and listen to inputs
+        window.addEventListener('DOMContentLoaded', () => {
+            lucide.createIcons();
+            
+            // Register input handlers
+            inputs.forEach(input => {
+                input.addEventListener('input', function() {
+                    formatInput(this);
+                    calculateScores();
+                });
+                input.addEventListener('blur', function() {
+                    // Auto pad decimal zeroes on focus loss if it is a number
+                    padDecimals(this);
+                });
+            });
+
+            // Read stored history on load
+            loadHistoryFromMemory();
+        });
+
+        // Decimal formatting and validation engine
+        function formatInput(input) {
+            let value = input.value;
+            
+            // Replace invalid characters: allow only numbers, dots, and commas
+            let cleaned = value.replace(/[^0-9.,]/g, '');
+            
+            // Only allow single dot or comma separator
+            const separatorIndex = cleaned.search(/[.,]/);
+            if (separatorIndex !== -1) {
+                let before = cleaned.slice(0, separatorIndex);
+                let sep = cleaned[separatorIndex];
+                let after = cleaned.slice(separatorIndex + 1).replace(/[.,]/g, ''); // strip out duplicate separators
+                
+                // Limit decimal numbers to max 2 digits
+                after = after.slice(0, 2);
+                cleaned = before + sep + after;
+            }
+
+            // Cap absolute score values at 10.00
+            let parsed = parseFloat(cleaned.replace(',', '.'));
+            if (!isNaN(parsed) && parsed > 10) {
+                cleaned = "10";
+            }
+
+            if (value !== cleaned) {
+                input.value = cleaned;
+            }
+        }
+
+        function padDecimals(input) {
+            let value = input.value.trim();
+            if (value === "") return;
+            
+            // Parse using our universal replacement
+            let num = parseFloat(value.replace(',', '.'));
+            if (!isNaN(num)) {
+                // Return formatted value with same preferred comma/dot separator
+                const hasComma = value.includes(',');
+                let formatted = num.toFixed(2);
+                if (hasComma) {
+                    formatted = formatted.replace('.', ',');
+                }
+                input.value = formatted;
+            }
+        }
+
+        // Safe parser for raw strings with dots/commas
+        function parseScore(valStr) {
+            if (!valStr || valStr.trim() === "") return NaN;
+            let normalized = valStr.toString().replace(',', '.').trim();
+            let parsed = parseFloat(normalized);
+            return isNaN(parsed) ? NaN : parsed;
+        }
+
+        // Trigger manual calculate button (triggers success / failure sounds explicitly)
+        function triggerManualCalculate() {
+            const result = calculateScores();
+            if (result && result.computed) {
+                playSound(result.isPass);
+                
+                // Scroll beautifully into viewport on mobile
+                resultBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+            }
+        }
+
+        // Clear All Fields
+        function clearScores() {
+            inputs.forEach(input => {
+                input.value = "";
+                // Hide error badges
+                const mId = input.id.replace('score-', '');
+                const badge = document.getElementById(`badge-${mId}`);
+                if (badge) badge.classList.add('hidden');
+            });
+            emptyState.classList.remove('hidden');
+            calculatedState.classList.add('hidden');
+            resultHeader.className = "bg-gradient-to-r from-slate-700 to-slate-800 text-white px-6 py-5 flex items-center justify-between";
+            resultBadge.textContent = "CHỜ NHẬP LIỆU";
+        }
+
+        // Primary Core Computation Engine
+        function calculateScores() {
+            // Read basic inputs
+            const scoreToan = parseScore(document.getElementById('score-toan').value);
+            const scoreVan = parseScore(document.getElementById('score-van').value);
+            const scoreTc1 = parseScore(document.getElementById('score-tc1').value);
+            const scoreTc2 = parseScore(document.getElementById('score-tc2').value);
+            const scoreDtb12 = parseScore(document.getElementById('score-dtb12').value);
+            
+            // Read optional additions (treated as 0 if blank/invalid)
+            let scoreKhuyenKhich = parseScore(document.getElementById('score-khuyenkhich').value);
+            let scoreUuTien = parseScore(document.getElementById('score-uutien').value);
+            if (isNaN(scoreKhuyenKhich)) scoreKhuyenKhich = 0;
+            if (isNaN(scoreUuTien)) scoreUuTien = 0;
+
+            const configKK = document.getElementById('config-khuyenkhich').value;
+
+            // Check if essential fields are completed
+            const examCompleted = !isNaN(scoreToan) && !isNaN(scoreVan) && !isNaN(scoreTc1) && !isNaN(scoreTc2);
+            const dtb12Completed = !isNaN(scoreDtb12);
+
+            // Hide/Show warning badges for each input separately during calculation
+            checkIndividualParalysis('toan', scoreToan);
+            checkIndividualParalysis('van', scoreVan);
+            checkIndividualParalysis('tc1', scoreTc1);
+            checkIndividualParalysis('tc2', scoreTc2);
+
+            if (!examCompleted || !dtb12Completed) {
+                emptyState.classList.remove('hidden');
+                calculatedState.classList.add('hidden');
+                resultHeader.className = "bg-gradient-to-r from-slate-700 to-slate-800 text-white px-6 py-5 flex items-center justify-between";
+                resultBadge.textContent = "CHỜ NHẬP LIỆU";
+                return { computed: false };
+            }
+
+            // All core parameters are filled!
+            emptyState.classList.add('hidden');
+            calculatedState.classList.remove('hidden');
+
+            // Detect score paralysis (Any core exam score <= 1.0)
+            const isParalyzed = (scoreToan <= 1.0 || scoreVan <= 1.0 || scoreTc1 <= 1.0 || scoreTc2 <= 1.0);
+
+            // Compute exam average (round to 2 decimal places)
+            let avgExams = (scoreToan + scoreVan + scoreTc1 + scoreTc2) / 4;
+            avgExams = Math.round(avgExams * 100) / 100;
+
+            // Process khuyen khich division
+            let realKK = scoreKhuyenKhich;
+            if (configKK === 'divide') {
+                realKK = scoreKhuyenKhich / 4;
+            }
+
+            // Apply Graduation formula weights (Always 50% Exams + 50% GPA)
+            let scoreBeforeAddition = 0;
+            let finalGradScore = 0;
+
+            if (configKK === 'divide') {
+                scoreBeforeAddition = (((avgExams + realKK) * 5) + (scoreDtb12 * 5)) / 10;
+            } else {
+                scoreBeforeAddition = ((avgExams * 5) + (scoreDtb12 * 5)) / 10 + realKK;
+            }
+            finalGradScore = scoreBeforeAddition + scoreUuTien;
+
+            // Cap the final graduation score at 10.00
+            if (finalGradScore > 10) finalGradScore = 10;
+            
+            // Round final score to 2 decimal places
+            finalGradScore = Math.round(finalGradScore * 100) / 100;
+
+            // Decide pass/fail status
+            let isPass = finalGradScore >= 5.00 && !isParalyzed;
+
+            // Update DOM Results
+            finalScoreEl.textContent = finalGradScore.toFixed(2);
+            stepDtbExams.textContent = avgExams.toFixed(2);
+            stepDtb12.textContent = scoreDtb12.toFixed(2);
+            stepKhuyenkhich.textContent = scoreKhuyenKhich > 0 ? (configKK === 'divide' ? `+${scoreKhuyenKhich} (Quy đổi: +${realKK.toFixed(2)})` : `+${scoreKhuyenKhich.toFixed(2)}`) : "0.00";
+            stepUutien.textContent = scoreUuTien > 0 ? `+${scoreUuTien.toFixed(2)}` : "0.00";
+
+            // Visualise the formula mathematically
+            const formulaWeightLabelExams = "5";
+            const formulaWeightLabelGPA = "5";
+            
+            if (configKK === 'divide') {
+                formulaMath.innerHTML = `ĐXTN = [((TB<sub>Môn</sub> + KK/4) &times; ${formulaWeightLabelExams} + ĐTB<sub>3Năm</sub> &times; ${formulaWeightLabelGPA}) / 10] + UT<br>= [((#EXAMS + #KK) &times; ${formulaWeightLabelExams} + #GPA &times; ${formulaWeightLabelGPA}) / 10] + #UT`
+                    .replace('#EXAMS', avgExams.toFixed(2))
+                    .replace('#KK', realKK.toFixed(2))
+                    .replace('#GPA', scoreDtb12.toFixed(2))
+                    .replace('#UT', scoreUuTien.toFixed(2));
+            } else {
+                formulaMath.innerHTML = `ĐXTN = [(TB<sub>Môn</sub> &times; ${formulaWeightLabelExams} + ĐTB<sub>3Năm</sub> &times; ${formulaWeightLabelGPA}) / 10] + KK + UT<br>= [(#EXAMS &times; ${formulaWeightLabelExams} + #GPA &times; ${formulaWeightLabelGPA}) / 10] + #KK + #UT`
+                    .replace('#EXAMS', avgExams.toFixed(2))
+                    .replace('#GPA', scoreDtb12.toFixed(2))
+                    .replace('#KK', scoreKhuyenKhich.toFixed(2))
+                    .replace('#UT', scoreUuTien.toFixed(2));
+            }
+
+            // Render status UI colors dynamically
+            if (isPass) {
+                // PASS
+                resultHeader.className = "bg-gradient-to-r from-emerald-600 to-teal-700 text-white px-6 py-5 flex items-center justify-between shadow-md";
+                resultBadge.textContent = "ĐỦ ĐIỀU KIỆN";
+                resultBadge.className = "text-xs font-extrabold bg-emerald-500/20 px-3 py-1 rounded-full border border-emerald-400/30 backdrop-blur-md text-emerald-100";
+                
+                verdictBanner.className = "mx-auto max-w-sm p-4 bg-emerald-50 border border-emerald-100 text-emerald-800 rounded-3xl flex items-center justify-center gap-3";
+                verdictIconContainer.className = "p-2.5 bg-emerald-500 text-white rounded-full flex items-center justify-center shadow-sm animate-bounce";
+                verdictIcon.className = "w-6 h-6 text-white";
+                verdictIcon.setAttribute('data-lucide', 'check-circle-2');
+                verdictStatus.textContent = "ĐẬU";
+                verdictStatus.className = "text-2xl font-black block leading-none text-emerald-700";
+                verdictSubtext.textContent = "Đủ điều kiện xét tốt nghiệp";
+                
+                paralysisAlertBox.classList.add('hidden');
+            } else {
+                // FAIL
+                resultHeader.className = "bg-gradient-to-r from-rose-600 to-red-700 text-white px-6 py-5 flex items-center justify-between shadow-md";
+                resultBadge.textContent = "KHÔNG ĐỦ ĐIỀU KIỆN";
+                resultBadge.className = "text-xs font-extrabold bg-rose-500/20 px-3 py-1 rounded-full border border-rose-400/30 backdrop-blur-md text-rose-100";
+                
+                verdictBanner.className = "mx-auto max-w-sm p-4 bg-rose-50 border border-rose-100 text-rose-800 rounded-3xl flex items-center justify-center gap-3";
+                verdictIconContainer.className = "p-2.5 bg-rose-500 text-white rounded-full flex items-center justify-center shadow-sm";
+                verdictIcon.className = "w-6 h-6 text-white";
+                verdictIcon.setAttribute('data-lucide', 'x-circle');
+                verdictStatus.textContent = "Rớt";
+                verdictStatus.className = "text-2xl font-black block leading-none text-rose-700";
+                verdictSubtext.textContent = "Không đủ điều kiện xét tốt nghiệp";
+
+                if (isParalyzed) {
+                    paralysisAlertBox.classList.remove('hidden');
+                    // Find exactly which ones are paralyzed
+                    let paralyzedList = [];
+                    if (scoreToan <= 1.0) paralyzedList.push("Toán học");
+                    if (scoreVan <= 1.0) paralyzedList.push("Ngữ văn");
+                    if (scoreTc1 <= 1.0) paralyzedList.push("Tự chọn 1");
+                    if (scoreTc2 <= 1.0) paralyzedList.push("Tự chọn 2");
+                    
+                    paralysisDetails.innerHTML = `Bạn có môn thi đạt từ 1.0 điểm trở xuống (<strong>${paralyzedList.join(', ')}</strong>), phạm phải điểm liệt tốt nghiệp.`;
+                } else {
+                    paralysisAlertBox.classList.add('hidden');
+                }
+            }
+
+            lucide.createIcons();
+            return { computed: true, isPass, score: finalGradScore, isParalyzed };
+        }
+
+        // Sub-function to highlight individual paralysis on input label
+        function checkIndividualParalysis(mId, val) {
+            const badge = document.getElementById(`badge-${mId}`);
+            if (!badge) return;
+            if (!isNaN(val) && val <= 1.0) {
+                badge.classList.remove('hidden');
+            } else {
+                badge.classList.add('hidden');
+            }
+        }
+
+        // Scenario Persistence Layer (Memory save & render)
+        function saveCurrentScenario() {
+            const scoreToan = document.getElementById('score-toan').value;
+            const scoreVan = document.getElementById('score-van').value;
+            const scoreTc1 = document.getElementById('score-tc1').value;
+            const scoreTc2 = document.getElementById('score-tc2').value;
+            const subTc1 = "Tự chọn 1";
+            const subTc2 = "Tự chọn 2";
+            const scoreDtb12 = document.getElementById('score-dtb12').value;
+            
+            const results = calculateScores();
+            if (!results || !results.computed) return;
+
+            const label = `Toán: ${scoreToan} | Văn: ${scoreVan} | ${subTc1}: ${scoreTc1} | ${subTc2}: ${scoreTc2} (ĐTB 3 Năm: ${scoreDtb12})`;
+            
+            const scenario = {
+                id: Date.now(),
+                label: label,
+                score: results.score,
+                isPass: results.isPass,
+                isParalyzed: results.isParalyzed,
+                ratio: selectedRatio
+            };
+
+            savedScenarios.unshift(scenario);
+            if (savedScenarios.length > 5) savedScenarios.pop(); // Hold up to 5 history states
+            
+            localStorage.setItem('thpt_scenarios', JSON.stringify(savedScenarios));
+            renderHistory();
+        }
+
+        function loadHistoryFromMemory() {
+            const raw = localStorage.getItem('thpt_scenarios');
+            if (raw) {
+                try {
+                    savedScenarios = JSON.parse(raw);
+                    renderHistory();
+                } catch (e) {
+                    savedScenarios = [];
+                }
+            }
+        }
+
+        function renderHistory() {
+            if (savedScenarios.length === 0) {
+                historyBox.classList.add('hidden');
+                return;
+            }
+
+            historyBox.classList.remove('hidden');
+            historyList.innerHTML = '';
+
+            savedScenarios.forEach(item => {
+                const card = document.createElement('div');
+                card.className = `p-3.5 rounded-2xl border transition-all flex items-center justify-between text-xs gap-3 ${
+                    item.isPass 
+                        ? 'bg-emerald-50/40 border-emerald-100 hover:bg-emerald-50' 
+                        : 'bg-rose-50/40 border-rose-100 hover:bg-rose-50'
+                }`;
+
+                const badgeHtml = item.isPass 
+                    ? `<span class="bg-emerald-100 text-emerald-800 font-bold px-2 py-0.5 rounded-md">ĐỖ: ${item.score.toFixed(2)}</span>`
+                    : (item.isParalyzed 
+                        ? `<span class="bg-rose-100 text-rose-800 font-bold px-2 py-0.5 rounded-md">LIỆT: ${item.score.toFixed(2)}</span>`
+                        : `<span class="bg-rose-100 text-rose-800 font-bold px-2 py-0.5 rounded-md">TRƯỢT: ${item.score.toFixed(2)}</span>`);
+
+                card.innerHTML = `
+                    <div class="space-y-1.5 flex-grow truncate">
+                        <div class="flex items-center gap-2">
+                            ${badgeHtml}
+                            <span class="text-[10px] text-slate-400 font-semibold uppercase">Trọng số: 50% - 50%</span>
+                        </div>
+                        <p class="text-[11px] text-slate-500 truncate" title="${item.label}">${item.label}</p>
+                    </div>
+                    <button onclick="removeScenario(${item.id})" class="text-slate-400 hover:text-rose-500 p-1 rounded transition-colors" title="Xóa">
+                        <i data-lucide="trash-2" class="w-4 h-4"></i>
+                    </button>
+                `;
+                historyList.appendChild(card);
+            });
+
+            lucide.createIcons();
+        }
+
+        // Remove item from saved scenarios
+        function removeScenario(id) {
+            savedScenarios = savedScenarios.filter(i => i.id !== id);
+            localStorage.setItem('thpt_scenarios', JSON.stringify(savedScenarios));
+            renderHistory();
+        }
+
+        // Clear all saved scenario history
+        function clearHistory() {
+            savedScenarios = [];
+            localStorage.removeItem('thpt_scenarios');
+            renderHistory();
+        }
+    </script>
+</body>
+</html>
